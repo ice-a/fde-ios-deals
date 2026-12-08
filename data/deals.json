@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-08T02:25:26.733Z",
-  "total": 314,
+  "updatedAt": "2026-12-08T13:31:22.395Z",
+  "total": 316,
   "deals": [
+    {
+      "id": "6789645403",
+      "name": "CompassOne",
+      "artist": "Ona Pacholo Asis",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/44/d3/a244d3e8-d8bd-c5fc-e87d-9a40d1a5d3c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/compassone/id6789645403?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Navigation",
+      "foundAt": "2026-12-08T13:31:22.380Z",
+      "notified": true
+    },
+    {
+      "id": "6772130038",
+      "name": "PromptDock AI",
+      "artist": "Makoto Fukuoka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/ad/8f/95ad8f71-7916-01a2-354e-3c82877e9bd6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/promptdock-ai/id6772130038?uo=4",
+      "region": "us",
+      "originalPrice": 1.49,
+      "originalPriceLabel": "$1.49",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Productivity",
+      "foundAt": "2026-12-08T13:31:22.380Z",
+      "notified": true
+    },
     {
       "id": "6469514091",
       "name": "指南针速度仪 - GPS测速与海拔",
