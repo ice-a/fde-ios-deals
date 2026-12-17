@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-17T15:57:43.123Z",
-  "total": 422,
+  "updatedAt": "2026-12-17T20:11:27.054Z",
+  "total": 423,
   "deals": [
+    {
+      "id": "6816751917",
+      "name": "Putty Buddy",
+      "artist": "Bad Assassin Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/3d/62/d23d62f2-ca55-fe33-5e54-5909797f57ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/putty-buddy/id6816751917?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 4.71429,
+      "ratingCount": 49,
+      "genre": "Graphics & Design",
+      "foundAt": "2026-12-17T20:11:27.006Z",
+      "notified": true
+    },
     {
       "id": "6840615681",
       "name": "指尖钢琴-手表演奏家",
