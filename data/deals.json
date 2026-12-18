@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-18T20:23:48.065Z",
-  "total": 444,
+  "updatedAt": "2026-12-18T23:49:07.392Z",
+  "total": 446,
   "deals": [
+    {
+      "id": "6807262521",
+      "name": "Great Circle Map",
+      "artist": "The NFC Mint LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/a6/01/60a601c2-3e1f-747a-c18b-4c4b98698773/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/great-circle-map/id6807262521?uo=4",
+      "region": "cn",
+      "originalPrice": 22,
+      "originalPriceLabel": "¥22.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Navigation",
+      "foundAt": "2026-12-18T23:49:07.369Z",
+      "notified": true
+    },
+    {
+      "id": "6839732886",
+      "name": "Ruff match",
+      "artist": "JOSE ANDRES BONIFAZ AREVALO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/7b/bc/aa7bbcea-2ccd-f427-1fa3-ca3b3f00056f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/ruff-match/id6839732886?uo=4",
+      "region": "us",
+      "originalPrice": 2.99,
+      "originalPriceLabel": "$2.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Social Networking",
+      "foundAt": "2026-12-18T23:49:07.369Z",
+      "notified": true
+    },
     {
       "id": "1232505615",
       "name": "ZAD - 塞尔达攻略",
