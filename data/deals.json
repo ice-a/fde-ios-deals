@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-19T03:02:35.056Z",
+  "updatedAt": "2026-12-19T09:31:26.309Z",
   "total": 447,
   "deals": [
+    {
+      "id": "6821840147",
+      "name": "Vekunel",
+      "artist": "Makoto Fukuoka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/9b/38/8d9b38f5-c4ea-c643-eed0-b2920371b23b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/vekunel/id6821840147?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Shopping",
+      "foundAt": "2026-12-19T09:31:26.266Z",
+      "notified": false
+    },
+    {
+      "id": "6804756535",
+      "name": "重复购物清单",
+      "artist": "Makoto Fukuoka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/b4/c8/0fb4c84b-c6ce-af3f-1e81-041f40244971/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E9%87%8D%E5%A4%8D%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95/id6804756535?uo=4",
+      "region": "cn",
+      "originalPrice": 3,
+      "originalPriceLabel": "¥3.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Shopping",
+      "foundAt": "2026-12-19T09:31:26.266Z",
+      "notified": false
+    },
     {
       "id": "6841019321",
       "name": "CrazyDuo - 屏幕整蛊",
@@ -1428,21 +1458,6 @@
       "notified": true
     },
     {
-      "id": "6804756535",
-      "name": "重复购物清单",
-      "artist": "Makoto Fukuoka",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/b4/c8/0fb4c84b-c6ce-af3f-1e81-041f40244971/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/cn/app/%E9%87%8D%E5%A4%8D%E8%B4%AD%E7%89%A9%E6%B8%85%E5%8D%95/id6804756535?uo=4",
-      "region": "cn",
-      "originalPrice": 6,
-      "originalPriceLabel": "¥6.00",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Shopping",
-      "foundAt": "2026-12-12T01:44:44.899Z",
-      "notified": true
-    },
-    {
       "id": "6814510070",
       "name": "无尽挂机-文字游戏挂机刷副本PK挑战BOSS",
       "artist": "爱东 彭",
@@ -1679,21 +1694,6 @@
       "rating": 4.2,
       "ratingCount": 5,
       "genre": "Finance",
-      "foundAt": "2026-12-10T16:14:59.287Z",
-      "notified": true
-    },
-    {
-      "id": "6821840147",
-      "name": "Vekunel",
-      "artist": "Makoto Fukuoka",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/9b/38/8d9b38f5-c4ea-c643-eed0-b2920371b23b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/cn/app/vekunel/id6821840147?uo=4",
-      "region": "cn",
-      "originalPrice": 22,
-      "originalPriceLabel": "¥22.00",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Shopping",
       "foundAt": "2026-12-10T16:14:59.287Z",
       "notified": true
     },
