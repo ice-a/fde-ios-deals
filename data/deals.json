@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-20T06:46:51.086Z",
-  "total": 458,
+  "updatedAt": "2026-12-20T13:00:01.698Z",
+  "total": 460,
   "deals": [
+    {
+      "id": "6751155188",
+      "name": "打印机:手机打印无线WiFi扫描复印助手",
+      "artist": "蔓 张",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/50/f7/a350f79f-3cf8-f66e-e37f-d68078888d1c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E6%89%93%E5%8D%B0%E6%9C%BA-%E6%89%8B%E6%9C%BA%E6%89%93%E5%8D%B0%E6%97%A0%E7%BA%BFwifi%E6%89%AB%E6%8F%8F%E5%A4%8D%E5%8D%B0%E5%8A%A9%E6%89%8B/id6751155188?uo=4",
+      "region": "cn",
+      "originalPrice": 3,
+      "originalPriceLabel": "¥3.00",
+      "rating": 4.25532,
+      "ratingCount": 47,
+      "genre": "Utilities",
+      "foundAt": "2026-12-20T13:00:01.647Z",
+      "notified": true
+    },
+    {
+      "id": "6811880662",
+      "name": "CAD 檢視器 Pro",
+      "artist": "昂 熊",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/a0/d9/8ea0d970-c1da-5b86-44a0-ad5f04e15262/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/cad-%E6%AA%A2%E8%A6%96%E5%99%A8-pro/id6811880662?uo=4",
+      "region": "hk",
+      "originalPrice": 18,
+      "originalPriceLabel": "HK$ 18.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Graphics & Design",
+      "foundAt": "2026-12-20T13:00:01.647Z",
+      "notified": true
+    },
     {
       "id": "6822896434",
       "name": "Day 日历",
