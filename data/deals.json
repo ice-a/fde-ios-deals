@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-20T20:56:09.448Z",
-  "total": 463,
+  "updatedAt": "2026-12-21T00:04:11.555Z",
+  "total": 464,
   "deals": [
+    {
+      "id": "1198057728",
+      "name": "Smart Closet - Your Stylist",
+      "artist": "Rabbit Tech Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/20/9e/39209eba-28e1-3d90-43b0-57bb48256375/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/smart-closet-your-stylist/id1198057728?uo=4",
+      "region": "hk",
+      "originalPrice": 22,
+      "originalPriceLabel": "HK$ 22.00",
+      "rating": 4.39063,
+      "ratingCount": 64,
+      "genre": "Shopping",
+      "foundAt": "2026-12-21T00:04:11.526Z",
+      "notified": true
+    },
+    {
+      "id": "1198057728",
+      "name": "Smart Closet - Your Stylist",
+      "artist": "Rabbit Tech Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/20/9e/39209eba-28e1-3d90-43b0-57bb48256375/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/smart-closet-your-stylist/id1198057728?uo=4",
+      "region": "us",
+      "originalPrice": 2.99,
+      "originalPriceLabel": "$2.99",
+      "rating": 4.41579,
+      "ratingCount": 4358,
+      "genre": "Shopping",
+      "foundAt": "2026-12-21T00:04:11.526Z",
+      "notified": true
+    },
     {
       "id": "6737703015",
       "name": "Cipher Chats",
@@ -2114,21 +2144,6 @@
       "rating": 5,
       "ratingCount": 1,
       "genre": "Utilities",
-      "foundAt": "2026-12-09T11:50:23.908Z",
-      "notified": true
-    },
-    {
-      "id": "1198057728",
-      "name": "Smart Closet - Your Stylist",
-      "artist": "Rabbit Tech Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/04/bd/7004bd58-e9db-7835-1718-cd50883f3c1e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/smart-closet-your-stylist/id1198057728?uo=4",
-      "region": "us",
-      "originalPrice": 2.99,
-      "originalPriceLabel": "$2.99",
-      "rating": 4.41682,
-      "ratingCount": 4352,
-      "genre": "Shopping",
       "foundAt": "2026-12-09T11:50:23.908Z",
       "notified": true
     },
