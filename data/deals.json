@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-22T17:48:53.052Z",
-  "total": 482,
+  "updatedAt": "2026-12-22T22:40:00.904Z",
+  "total": 484,
   "deals": [
+    {
+      "id": "6826622402",
+      "name": "LocalSpend - Budget Tracker",
+      "artist": "Nikolay Rangelov",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/90/b6/5490b67b-b8e8-a892-147b-dd3cbef30872/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/localspend-budget-tracker/id6826622402?uo=4",
+      "region": "us",
+      "originalPrice": 14.99,
+      "originalPriceLabel": "$14.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Finance",
+      "foundAt": "2026-12-22T22:40:00.854Z",
+      "notified": true
+    },
+    {
+      "id": "6795471605",
+      "name": "BibleGlobe",
+      "artist": "OLIVER ALEXANDER BODIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/37/ab/f637abc6-b749-1098-7c56-5baac31d63a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/bibleglobe/id6795471605?uo=4",
+      "region": "us",
+      "originalPrice": 3.99,
+      "originalPriceLabel": "$3.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Reference",
+      "foundAt": "2026-12-22T22:40:00.854Z",
+      "notified": true
+    },
     {
       "id": "386628906",
       "name": "Star Rover - 觀星指南",
