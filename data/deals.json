@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-21T22:12:04.893Z",
-  "total": 475,
+  "updatedAt": "2026-12-22T03:26:33.449Z",
+  "total": 476,
   "deals": [
+    {
+      "id": "6841471463",
+      "name": "SenseSaku: Notes & Passwords",
+      "artist": "毅 肖",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/33/a4/9233a422-cb52-b81d-97c6-c9095236d342/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/sensesaku-notes-passwords/id6841471463?uo=4",
+      "region": "us",
+      "originalPrice": 0.99,
+      "originalPriceLabel": "$0.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Productivity",
+      "foundAt": "2026-12-22T03:26:33.392Z",
+      "notified": true
+    },
     {
       "id": "6821840147",
       "name": "Vekunel",
