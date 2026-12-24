@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T16:42:57.541Z",
+  "updatedAt": "2026-12-24T21:46:46.691Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6840522230",
+      "name": "Flood Window: Backyard Rink",
+      "artist": "Jacob Williams",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/44/a4/af44a4a5-d0a5-09f2-b52d-66305588bd3a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/flood-window-backyard-rink/id6840522230?uo=4",
+      "region": "us",
+      "originalPrice": 4.99,
+      "originalPriceLabel": "$4.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Sports",
+      "foundAt": "2026-12-24T21:46:46.634Z",
+      "notified": true
+    },
     {
       "id": "488674899",
       "name": "实时天气雷达Pro - 降雨预报",
@@ -7484,21 +7499,6 @@
       "rating": 4.36538,
       "ratingCount": 52,
       "genre": "Lifestyle",
-      "foundAt": "2026-11-30T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "364876095",
-      "name": "Jump Desktop (RDP, VNC, Fluid)",
-      "artist": "Phase Five Systems",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/20/8d/59208d93-c00c-a804-4cbf-5767e045da03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=4",
-      "region": "us",
-      "originalPrice": 14.99,
-      "originalPriceLabel": "",
-      "rating": 4.50196,
-      "ratingCount": 1789,
-      "genre": "Business",
       "foundAt": "2026-11-30T12:00:00.000Z",
       "notified": false
     }
