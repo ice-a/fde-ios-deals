@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T21:46:46.691Z",
+  "updatedAt": "2026-12-25T02:00:37.320Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6802221803",
+      "name": "VocalNote AI",
+      "artist": "晓飞 李",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/f3/aa/69f3aa76-33a7-1760-af38-af2d7f92aaa9/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/vocalnote-ai/id6802221803?uo=4",
+      "region": "cn",
+      "originalPrice": 22,
+      "originalPriceLabel": "¥22.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Productivity",
+      "foundAt": "2026-12-25T02:00:37.262Z",
+      "notified": false
+    },
     {
       "id": "6840522230",
       "name": "Flood Window: Backyard Rink",
@@ -2340,21 +2355,6 @@
       "ratingCount": 0,
       "genre": "Photo & Video",
       "foundAt": "2026-12-13T22:27:33.968Z",
-      "notified": true
-    },
-    {
-      "id": "6802221803",
-      "name": "VocalNote AI",
-      "artist": "晓飞 李",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/f3/aa/69f3aa76-33a7-1760-af38-af2d7f92aaa9/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/cn/app/vocalnote-ai/id6802221803?uo=4",
-      "region": "cn",
-      "originalPrice": 8,
-      "originalPriceLabel": "¥8.00",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Productivity",
-      "foundAt": "2026-12-13T06:34:25.778Z",
       "notified": true
     },
     {
