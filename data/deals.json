@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-27T20:53:27.119Z",
+  "updatedAt": "2026-12-28T00:27:17.603Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6841234823",
+      "name": "Sleep Mixer: Sound Optimizer",
+      "artist": "Christopher Arnold",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/f6/c7/63f6c7ed-2702-d190-cebc-e27e1eb0feee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/sleep-mixer-sound-optimizer/id6841234823?uo=4",
+      "region": "us",
+      "originalPrice": 0.99,
+      "originalPriceLabel": "$0.99",
+      "rating": 5,
+      "ratingCount": 3,
+      "genre": "Entertainment",
+      "foundAt": "2026-12-28T00:27:17.544Z",
+      "notified": true
+    },
+    {
+      "id": "6776135337",
+      "name": "Catholic chaplet, prayer beads",
+      "artist": "Liridon Tahiraj",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/9b/2c/539b2cb3-5aa6-4932-360d-67006fadef0b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/catholic-chaplet-prayer-beads/id6776135337?uo=4",
+      "region": "us",
+      "originalPrice": 6.99,
+      "originalPriceLabel": "$6.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Lifestyle",
+      "foundAt": "2026-12-28T00:27:17.544Z",
+      "notified": true
+    },
     {
       "id": "1422605014",
       "name": "3D全球天气预报与实时降雨雷达，随时查看本地风况和卫星云图",
@@ -7469,36 +7499,6 @@
       "rating": 4.02436,
       "ratingCount": 1560,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1422480068",
-      "name": "Nautilus: Web, Word, Annotate",
-      "artist": "Kairoos Solutions SL",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/e6/88/82e688de-6317-e1f0-2e15-861dd814f2af/NautilusAppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/nautilus-web-word-annotate/id1422480068?uo=4",
-      "region": "us",
-      "originalPrice": 14.99,
-      "originalPriceLabel": "",
-      "rating": 4.56902,
-      "ratingCount": 3267,
-      "genre": "Productivity",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "592398757",
-      "name": "Grooves: Song Speed Changer",
-      "artist": "Open Planet Software",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/9b/78/3a9b7805-2a5f-cf09-690e-4db3baad6928/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/grooves-song-speed-changer/id592398757?uo=4",
-      "region": "us",
-      "originalPrice": 6.99,
-      "originalPriceLabel": "",
-      "rating": 3.72632,
-      "ratingCount": 95,
-      "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
