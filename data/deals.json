@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-30T23:54:04.708Z",
+  "updatedAt": "2026-12-31T04:18:38.244Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6839662054",
+      "name": "好习惯大冒险",
+      "artist": "武汉行谱智途信息技术有限责任公司",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/23/7a/a4237a79-392b-b629-dca2-3a3e48dce921/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E5%A5%BD%E4%B9%A0%E6%83%AF%E5%A4%A7%E5%86%92%E9%99%A9/id6839662054?uo=4",
+      "region": "cn",
+      "originalPrice": 6,
+      "originalPriceLabel": "¥6.00",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Education",
+      "foundAt": "2026-12-31T04:18:38.195Z",
+      "notified": true
+    },
+    {
+      "id": "6795734574",
+      "name": "CastNow Screen Share for IOS",
+      "artist": "新宇 刘",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/79/13/007913bb-4c07-1adb-07dc-8c5d5c313de0/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/castnow-screen-share-for-ios/id6795734574?uo=4",
+      "region": "hk",
+      "originalPrice": 8,
+      "originalPriceLabel": "HK$ 8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Utilities",
+      "foundAt": "2026-12-31T04:18:38.195Z",
+      "notified": true
+    },
     {
       "id": "1314407112",
       "name": "钓鱼晴雨表 - 渔民",
@@ -7469,36 +7499,6 @@
       "rating": 4.46666,
       "ratingCount": 15,
       "genre": "Productivity",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "6743115658",
-      "name": "TABS Pocket Edition",
-      "artist": "Landfall Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/7f/75/dc7f75c6-81f2-e048-d0a2-675fd8e4c875/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/tabs-pocket-edition/id6743115658?uo=4",
-      "region": "hk",
-      "originalPrice": 32,
-      "originalPriceLabel": "",
-      "rating": 3.78571,
-      "ratingCount": 28,
-      "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "6811795155",
-      "name": "Keeps：物品管理與單次成本",
-      "artist": "Chen He",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/92/b3/d792b31a-f887-984d-5afd-002e36b10213/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/keeps-%E7%89%A9%E5%93%81%E7%AE%A1%E7%90%86%E8%88%87%E5%96%AE%E6%AC%A1%E6%88%90%E6%9C%AC/id6811795155?uo=4",
-      "region": "hk",
-      "originalPrice": 44,
-      "originalPriceLabel": "",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Lifestyle",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
