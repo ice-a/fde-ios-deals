@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2027-01-01T17:01:51.381Z",
+  "updatedAt": "2027-01-01T22:36:17.143Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6816387897",
+      "name": "Movie Editor",
+      "artist": "Mikolaj Adamowicz",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/71/94/1d719455-c2b6-bb3f-b2d0-a4df0bb1fa4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/movie-editor/id6816387897?uo=4",
+      "region": "cn",
+      "originalPrice": 38,
+      "originalPriceLabel": "¥38.00",
+      "rating": 4,
+      "ratingCount": 1,
+      "genre": "Photo & Video",
+      "foundAt": "2027-01-01T22:36:17.107Z",
+      "notified": true
+    },
     {
       "id": "6798469780",
       "name": "Sayble：手表录音 AI 助理",
@@ -7484,21 +7499,6 @@
       "rating": 5,
       "ratingCount": 10,
       "genre": "Photo & Video",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1438243180",
-      "name": "Dark Reader for Safari",
-      "artist": "Dark Reader Ltd",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/b8/21/21b82106-98ee-95eb-394c-5628df961c68/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/dark-reader-for-safari/id1438243180?uo=4",
-      "region": "hk",
-      "originalPrice": 38,
-      "originalPriceLabel": "",
-      "rating": 4.42856,
-      "ratingCount": 7,
-      "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
